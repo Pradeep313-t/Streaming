@@ -21,6 +21,10 @@
     gap: 15px;
     margin-bottom: 30px;
     list-style: none;
+    color: aliceblue;
+}
+.footer ul li:hover{
+    color: #fff;
 }
 .copyright-text{
     color: gray;

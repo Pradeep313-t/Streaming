@@ -1,11 +1,12 @@
 import React, { useEffect, useRef } from 'react'
+import { Link } from 'react-router-dom'
 import './Navbar.css'
 import logo from '../../assets/logo.png'
 import search_icon from '../../assets/search_icon.svg'
 import bell_icon from '../../assets/bell_icon.svg'
 import profile_img from '../../assets/profile_img.png'
 import caret_icon from '../../assets/caret_icon.svg'
-import { logout } from '../../firebase'
+
 
 const Navbar = () => {
   const navRef = useRef();
@@ -43,7 +44,10 @@ const Navbar = () => {
           <img src={profile_img} alt='profile' className='profile'/>
           <img src={caret_icon} alt='caret' />
           <div className='dropdown'>
-            <p onClick={()=>{logout()}}>Sign Out of Netflix</p> 
+            <Link to="/login">
+              <p>Sign Out of Netflix</p>
+            </Link>
+             
           </div>
         </div>
       </div>

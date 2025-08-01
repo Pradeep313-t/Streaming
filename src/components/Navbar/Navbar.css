@@ -65,6 +65,7 @@
 .navbar .dropdown p{
     font-size: 13px; 
     cursor: pointer;
+    color: #fff;
 }
 .navbar-profile:hover .dropdown{
     display: block;
@@ -108,4 +109,7 @@
   font-weight: 500;
   color: #fff;
   margin-left: 5px;
+}
+.navigation{
+  color: #fff;
 }
